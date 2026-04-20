@@ -1,0 +1,2 @@
+# smith-connector
+для трелло
